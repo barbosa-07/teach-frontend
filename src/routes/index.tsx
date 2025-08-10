@@ -2,6 +2,7 @@ import { BrowserRouter, Routes as RouterRoutes, Route } from "react-router";
 import Counter from "../pages/counter/Counter";
 import Home from "../pages/counter/home";
 import Layout from "./layout";
+import { Login, Register } from "../pages/auth";
 
 // Placeholder components for Workflow and Lesson pages
 const WorkflowPage = () => (
@@ -38,7 +39,8 @@ const Routes = () => {
       <RouterRoutes>
         {/* Public routes outside app layout */}
         <Route path="/" element={<Home />} />
-        <Route path="/login" element={<div>Login Page</div>} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/register" element={<Register />} />
 
         {/* App routes with sidebar layout */}
         <Route path="/app" element={<Layout />}>

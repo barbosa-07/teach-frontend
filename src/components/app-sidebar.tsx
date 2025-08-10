@@ -8,7 +8,7 @@ import {
   SidebarMenuItem,
   SidebarMenuButton,
 } from "@/components/ui/sidebar";
-import { Home, Calculator, Workflow, BookOpen, User } from "lucide-react";
+import { Calculator, Workflow, BookOpen, User } from "lucide-react";
 import { Link } from "react-router";
 
 export function AppSidebar() {
@@ -27,14 +27,6 @@ export function AppSidebar() {
       <SidebarContent>
         <SidebarGroup>
           <SidebarMenu>
-            <SidebarMenuItem>
-              <SidebarMenuButton asChild tooltip="Home">
-                <Link to="/">
-                  <Home className="w-4 h-4" />
-                  <span>Home</span>
-                </Link>
-              </SidebarMenuButton>
-            </SidebarMenuItem>
             <SidebarMenuItem>
               <SidebarMenuButton asChild tooltip="Dashboard">
                 <Link to="/app">

@@ -7,8 +7,11 @@ import {
   Zap,
   CheckCircle,
 } from "lucide-react";
+import { Link, useNavigate } from "react-router";
 
 const Home = () => {
+  const navigate = useNavigate();
+
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100">
       {/* Hero Section */}
@@ -35,19 +38,36 @@ const Home = () => {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Link to="/login">
+                <Button
+                  size="lg"
+                  className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 text-lg"
+                >
+                  Get Started Free
+                  <ArrowRight className="ml-2 w-5 h-5" />
+                </Button>
+              </Link>
+              <Link to="/register">
+                <Button
+                  size="lg"
+                  variant="outline"
+                  className="px-8 py-3 text-lg border-2"
+                >
+                  Get Started
+                </Button>
+              </Link>
               <Button
                 size="lg"
-                className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 text-lg"
+                variant="ghost"
+                className="px-8 py-3 text-lg text-gray-700 hover:text-gray-900 hover:bg-gray-100"
+                onClick={() => {
+                  // Handle guest access logic here
+                  console.log("Guest access clicked");
+                  // Redirect to dashboard
+                  navigate("/app");
+                }}
               >
-                Get Started Free
-                <ArrowRight className="ml-2 w-5 h-5" />
-              </Button>
-              <Button
-                size="lg"
-                variant="outline"
-                className="px-8 py-3 text-lg border-2"
-              >
-                Watch Demo
+                Try Demo
               </Button>
             </div>
           </div>
@@ -165,9 +185,15 @@ const Home = () => {
             better learning experiences
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" variant="secondary" className="px-8 py-3 text-lg">
-              Start Free Trial
-            </Button>
+            <Link to="/register">
+              <Button
+                size="lg"
+                variant="secondary"
+                className="px-8 py-3 text-lg"
+              >
+                Start Free Trial
+              </Button>
+            </Link>
             <Button
               size="lg"
               variant="outline"
