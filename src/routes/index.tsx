@@ -1,8 +1,8 @@
 import { BrowserRouter, Routes as RouterRoutes, Route } from "react-router";
-import Counter from "../pages/counter/Counter";
-import Home from "../pages/counter/home";
+import Counter from "./counter/Counter";
+import Home from "./home";
 import Layout from "./layout";
-import { Login, Register } from "../pages/auth";
+import { Login, Register } from "./auth";
 
 // Placeholder components for Workflow and Lesson pages
 const WorkflowPage = () => (
