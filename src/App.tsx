@@ -1,10 +1,15 @@
 import "./App.css";
 import Routes from "./routes";
 
+import { Provider } from "react-redux";
+import store from "./store/app/store";
+
 function App() {
   return (
     <div className="app">
-      <Routes />
+      <Provider store={store}>
+        <Routes />
+      </Provider>
     </div>
   );
 }
