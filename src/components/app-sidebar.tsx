@@ -8,7 +8,7 @@ import {
   SidebarMenuItem,
   SidebarMenuButton,
 } from "@/components/ui/sidebar";
-import { Home, Calculator, Workflow, BookOpen } from "lucide-react";
+import { Home, Calculator, Workflow, BookOpen, User } from "lucide-react";
 import { Link } from "react-router";
 
 export function AppSidebar() {
@@ -63,11 +63,16 @@ export function AppSidebar() {
         </SidebarGroup>
       </SidebarContent>
       <SidebarFooter>
-        <div className="p-4 text-sm text-gray-500 group-data-[collapsible=icon]:hidden">
-          © 2024 Teach AI
+        <div className="p-4 flex items-center justify-between text-sm text-gray-500 group-data-[collapsible=icon]:hidden">
+          <span>© 2024 Teach AI</span>
+          <button className="p-2 hover:bg-gray-100 rounded-full transition-colors">
+            <User className="w-4 h-4" />
+          </button>
         </div>
-        <div className="p-4 text-sm text-gray-500 group-data-[collapsible=icon]:block hidden">
-          © 2024
+        <div className="p-4 flex items-center justify-center text-sm text-gray-500 group-data-[collapsible=icon]:block hidden">
+          <button className="p-2 hover:bg-gray-100 rounded-full transition-colors">
+            <User className="w-4 h-4" />
+          </button>
         </div>
       </SidebarFooter>
     </Sidebar>
